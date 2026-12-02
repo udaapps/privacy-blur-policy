@@ -1,1 +1,77 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Privacy Blur &amp; Smart Screenshot Redactor</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      color: #1e293b;
+      background: #f8fafc;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 32px;
+    }
+    h1 { font-size: 26px; color: #0f172a; margin-top: 0; }
+    h2 { font-size: 18px; color: #0f172a; margin-top: 26px; border-bottom: 1px solid #f1f5f9; padding-bottom: 6px; }
+    .meta { font-size: 14px; color: #64748b; margin-bottom: 24px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy for Privacy Blur &amp; Smart Screenshot Redactor</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 2, 2026 &nbsp;|&nbsp;
+      <strong>Developer:</strong> UDA Apps &nbsp;|&nbsp;
+      <strong>Contact:</strong> appwudara2016@gmail.com
+    </p>
+
+    <h2>1. Overview</h2>
+    <p>
+      Privacy Blur &amp; Smart Screenshot Redactor ("the Extension") is built with user privacy as its core principle. All redaction, blurring, and screenshot features execute 100% locally within your browser.
+    </p>
+
+    <h2>2. Data Collection and Usage</h2>
+    <p><strong>We do not collect, transmit, store, or sell any personal data or browsing history.</strong></p>
+    <ul>
+      <li><strong>Webpage Content:</strong> Text scanning (for email addresses, phone numbers, and API keys) and element blurring run strictly in-memory on your local device only when you actively click the Extension. No webpage content or screenshots are ever sent to external servers.</li>
+      <li><strong>Screenshots:</strong> Captured screenshots are generated locally via Chrome's native <code>captureVisibleTab</code> API and saved directly to your device's Downloads folder.</li>
+    </ul>
+
+    <h2>3. Local Browser Storage</h2>
+    <p>
+      The Extension uses Chrome's local storage API (<code>chrome.storage.local</code>) solely to remember your preferred blur style (Light, Heavy, or Blackout) across browser sessions. This setting remains on your device and is never transmitted externally.
+    </p>
+
+    <h2>4. Permissions Explanation</h2>
+    <ul>
+      <li><code>activeTab</code>: Used only when you click the Extension icon to apply blurs or capture a screenshot of the currently active tab.</li>
+      <li><code>scripting</code>: Used to inject the local redaction stylesheet and interactive click-to-blur element picker into the active webpage upon your action.</li>
+      <li><code>storage</code>: Used to save your selected blur intensity mode locally in your browser.</li>
+    </ul>
+
+    <h2>5. Third-Party Services &amp; Remote Code</h2>
+    <p>
+      The Extension does not use third-party analytics, tracking scripts, advertisements, or remotely hosted code.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy, contact us at: <strong>appwudara2016@gmail.com</strong>
+    </p>
+  </div>
+</body>
+</html>

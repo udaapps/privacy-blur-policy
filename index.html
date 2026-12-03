@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -34,41 +33,46 @@
   <div class="container">
     <h1>Privacy Policy for Privacy Blur &amp; Smart Screenshot Redactor</h1>
     <p class="meta">
-      <strong>Effective Date:</strong> December 2, 2026 &nbsp;|&nbsp;
+      <strong>Effective Date:</strong> December 3, 2026 &nbsp;|&nbsp;
       <strong>Developer:</strong> UDA Apps &nbsp;|&nbsp;
       <strong>Contact:</strong> appwudara2016@gmail.com
     </p>
 
     <h2>1. Overview</h2>
     <p>
-      Privacy Blur &amp; Smart Screenshot Redactor ("the Extension") is built with user privacy as its core principle. All redaction, blurring, and screenshot features execute 100% locally within your browser.
+      Privacy Blur &amp; Smart Screenshot Redactor ("the Extension") is built with user privacy as its core principle. All redaction, blurring, custom keyword scanning, and screenshot features execute 100% locally within your browser.
     </p>
 
     <h2>2. Data Collection and Usage</h2>
-    <p><strong>We do not collect, transmit, store, or sell any personal data or browsing history.</strong></p>
+    <p><strong>We do not collect, transmit, store, or sell any personal data, webpage content, screenshots, or browsing history.</strong></p>
     <ul>
-      <li><strong>Webpage Content:</strong> Text scanning (for email addresses, phone numbers, and API keys) and element blurring run strictly in-memory on your local device only when you actively click the Extension. No webpage content or screenshots are ever sent to external servers.</li>
+      <li><strong>Webpage Content:</strong> Text scanning (for email addresses, phone numbers, API keys, card patterns, and user-defined custom keywords) and element blurring run strictly in-memory on your local device only when you actively click the Extension.</li>
       <li><strong>Screenshots:</strong> Captured screenshots are generated locally via Chrome's native <code>captureVisibleTab</code> API and saved directly to your device's Downloads folder.</li>
     </ul>
 
     <h2>3. Local Browser Storage</h2>
     <p>
-      The Extension uses Chrome's local storage API (<code>chrome.storage.local</code>) solely to remember your preferred blur style (Light, Heavy, or Blackout) across browser sessions. This setting remains on your device and is never transmitted externally.
+      The Extension uses standard browser <code>localStorage</code> within the extension popup solely to remember your preferred blur style (Light, Heavy, or Blackout), your optional Pro custom keyword list, and your local Pro license activation status. This data remains on your device and is never sent to our servers.
     </p>
 
-    <h2>4. Permissions Explanation</h2>
+    <h2>4. Optional Pro License Verification (Third-Party API)</h2>
+    <p>
+      If you choose to purchase and activate a Pro Lifetime license, the Extension sends only the license key you enter and our product identifier to the official <strong>Gumroad License Verification API</strong> (<code>https://api.gumroad.com/v2/licenses/verify</code>) solely to validate your license status. No webpage content, screenshots, custom keywords, or browsing history are ever included in this request. Free users never trigger any external network requests.
+    </p>
+
+    <h2>5. Permissions Explanation</h2>
     <ul>
       <li><code>activeTab</code>: Used only when you click the Extension icon to apply blurs or capture a screenshot of the currently active tab.</li>
       <li><code>scripting</code>: Used to inject the local redaction stylesheet and interactive click-to-blur element picker into the active webpage upon your action.</li>
-      <li><code>storage</code>: Used to save your selected blur intensity mode locally in your browser.</li>
+      <li><code>https://api.gumroad.com/*</code> (Host Permission): Used exclusively to verify user-entered Pro license keys with Gumroad when activating a paid license.</li>
     </ul>
 
-    <h2>5. Third-Party Services &amp; Remote Code</h2>
+    <h2>6. Analytics, Ads &amp; Remote Code</h2>
     <p>
       The Extension does not use third-party analytics, tracking scripts, advertisements, or remotely hosted code.
     </p>
 
-    <h2>6. Contact</h2>
+    <h2>7. Contact</h2>
     <p>
       If you have any questions about this Privacy Policy, contact us at: <strong>appwudara2016@gmail.com</strong>
     </p>
